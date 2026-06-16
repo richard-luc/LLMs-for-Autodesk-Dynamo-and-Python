@@ -239,7 +239,7 @@
   "Dependencies": [],
   "NodeLibraryDependencies": [],
   "Thumbnail": "",
-  "GraphDocumentationURL": null,
+  "GraphDocumentationURL": "https://github.com/richard-luc/LLMs-with-Autodesk-Dynamo-Python",
   "ExtensionWorkspaceData": [
     {
       "ExtensionGuid": "28992e1d-abb9-417f-8b1b-05e053bee670",
@@ -254,7 +254,7 @@
       "Data": {}
     }
   ],
-  "Author": "",
+  "Author": "Richard",
   "Linting": {
     "activeLinter": "None",
     "activeLinterId": "7b75fb44-43fd-4631-a878-29f4d5d8399a",
